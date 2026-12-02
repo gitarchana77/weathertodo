@@ -38,6 +38,3 @@ Deploy the generated `dist` directory to a static host. For Vercel, use `npm run
 
 This frontend demo stores accounts, passwords, preferences, and tasks in each browser’s `localStorage`. Data does not sync across devices, and the demo login is not secure authentication. Use a real authentication service and database before relying on accounts or storing sensitive information.
 
-## Ownership
-
-This project is owned and deployed by [Archana](https://github.com/gitarchana77).
